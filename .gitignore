@@ -14,3 +14,4 @@ resultados_*/
 *.csv
 *.txt
 !requirements.txt
+!docs/img/*.png

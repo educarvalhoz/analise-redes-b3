@@ -50,6 +50,36 @@ Preços (Yahoo Finance) ─► log-retornos ─► correlação de Pearson ─�
 - Das arestas da MST de Pearson, 50,9% também estão na MST de Spearman.
 - A janela de 504 pregões foi a mais estável. A rede mudou mais quando a queda de março de 2020 saiu das janelas.
 
+### Gráficos
+
+#### Correlações
+
+| Distribuição das correlações | Matriz de correlação (ordenada por setor) |
+|---|---|
+| ![Histograma das correlações](docs/img/0_histograma_correlacoes.png) | ![Matriz de correlação](docs/img/1_matriz_correlacao.png) |
+
+#### Grafo completo × MST
+
+![Comparação entre o grafo completo e a MST](docs/img/extra_comparacao_grafo_mst.png)
+
+#### Comunidades na MST
+
+O tamanho de cada nó é proporcional à sua centralidade de intermediação.
+
+**Girvan-Newman (14 comunidades)**
+
+![MST colorida pelas comunidades do Girvan-Newman](docs/img/2_mst_girvan_newman.png)
+
+**Louvain (13 comunidades)**
+
+![MST colorida pelas comunidades do Louvain](docs/img/3_mst_louvain.png)
+
+#### Estabilidade temporal
+
+![Comparação das janelas temporais](docs/img/6_comparacao_janelas_temporais.png)
+
+![Estabilidade das comunidades ao longo do tempo](docs/img/7_estabilidade_comunidades.png)
+
 ## Estrutura
 
 | Arquivo | Conteúdo |
@@ -58,6 +88,7 @@ Preços (Yahoo Finance) ─► log-retornos ─► correlação de Pearson ─�
 | `analise_temporal.py` | Análise de comunidades em janelas móveis. Não depende da interface. |
 | `validacao.py` | Construção do grafo e da MST, Girvan-Newman por máxima modularidade, teste de permutação da NMI e sobreposição de arestas. |
 | `tests/` | Testes unitários com dados sintéticos. |
+| `docs/img/` | Gráficos da análise de 2020–2024, exibidos neste README. |
 
 ## Como executar
 
