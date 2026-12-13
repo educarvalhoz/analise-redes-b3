@@ -146,4 +146,4 @@ Python, pandas, NumPy, NetworkX, python-louvain, scikit-learn, Matplotlib, Seabo
 
 ## Autor
 
-**Eduardo dos Santos Carvalho**, orientado pelo prof. Claudio Maximiano, IFSP – Câmpus Presidente Epitácio, 2026.
+**Eduardo dos Santos Carvalho**, orientado pelo Prof. Me. Cláudio Maximiliano Zaina, IFSP – Câmpus Presidente Epitácio, 2026.
