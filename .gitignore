@@ -1,0 +1,16 @@
+# Ambiente e cache
+.venv/
+__pycache__/
+*.pyc
+.matplotlib/
+
+# Backups locais
+_backup_antes_revisao/
+
+# Saídas geradas pela análise (recriadas ao executar a aplicação)
+images/
+resultados_*/
+*.png
+*.csv
+*.txt
+!requirements.txt
