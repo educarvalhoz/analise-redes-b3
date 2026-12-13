@@ -143,3 +143,7 @@ Python, pandas, NumPy, NetworkX, python-louvain, scikit-learn, Matplotlib, Seabo
 - MANTEGNA, R. N. Hierarchical structure in financial markets. *The European Physical Journal B*, 1999.
 - GIRVAN, M.; NEWMAN, M. E. J. Community structure in social and biological networks. *PNAS*, 2002.
 - BLONDEL, V. D. et al. Fast unfolding of communities in large networks. *Journal of Statistical Mechanics*, 2008.
+
+## Autor
+
+**Eduardo dos Santos Carvalho**, orientado pelo prof. Claudio Maximiano, IFSP – Câmpus Presidente Epitácio, 2026.
